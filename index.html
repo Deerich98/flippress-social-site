@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flip-Press-Social — FlipPress's social publishing dashboard</title>
+<meta name="description" content="Flip-Press-Social is the internal dashboard FlipPress uses to publish its own marketing videos to the brand's connected social accounts, including TikTok.">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#16181d; --muted:#5b6270; --line:#e3e6ec;
+    --accent:#0b7285; --card:#f7f8fa;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#111318; --fg:#eef0f4; --muted:#a2abba; --line:#2a2f39;
+           --accent:#4dd0e1; --card:#181b22; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);
+       font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 22px 72px}
+  header{border-bottom:1px solid var(--line);padding-bottom:26px;margin-bottom:34px}
+  h1{font-size:31px;line-height:1.2;margin:0 0 8px}
+  .sub{color:var(--muted);margin:0;font-size:17px}
+  h2{font-size:19px;margin:38px 0 12px}
+  p{margin:0 0 14px}
+  ul{margin:0 0 14px;padding-left:22px}
+  li{margin-bottom:8px}
+  a{color:var(--accent)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:0 0 14px}
+  .card p:last-child{margin-bottom:0}
+  code{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-size:14px}
+  .cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
+       padding:11px 20px;border-radius:8px;font-weight:600;margin:6px 0 4px}
+  @media (prefers-color-scheme: dark){ .cta{color:#0d1117} }
+  footer{margin-top:46px;padding-top:22px;border-top:1px solid var(--line);
+         color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Flip-Press-Social</h1>
+  <p class="sub">The internal dashboard FlipPress uses to publish its own marketing content
+  to the brand's connected social accounts.</p>
+</header>
+
+<h2>What this application does</h2>
+<p>Flip-Press-Social is a private, team-only publishing dashboard operated by FlipPress. A
+signed-in team member connects the company's own brand accounts, selects a video or image the
+company produced, writes the caption, and publishes it to those accounts. Every post is the
+company's own marketing material, published to the company's own profiles.</p>
+<p>It is not a consumer product, not a marketplace, and not a service offered to third parties.
+No member of the public can sign in, and no third-party content is published through it.</p>
+
+<h2>How this application uses TikTok</h2>
+<div class="card">
+  <p><strong>Login Kit</strong> — <code>user.info.basic</code><br>
+  The "Connect TikTok" button starts TikTok's OAuth flow. After the account owner consents, the
+  access and refresh tokens are stored server-side and the dashboard shows the connected state so
+  the user can see which account will receive a post.</p>
+</div>
+<div class="card">
+  <p><strong>Content Posting API</strong> — <code>video.upload</code>, <code>video.publish</code><br>
+  From the dashboard the user selects an uploaded video, sets the title, privacy level, and
+  interaction settings, confirms the required disclosures, and publishes it to the connected
+  account. <code>video.upload</code> covers the upload path; <code>video.publish</code> covers
+  direct posting. Each publish is an explicit action taken by the user in the dashboard —
+  nothing is posted automatically without that action.</p>
+</div>
+
+<h2>How data is handled</h2>
+<ul>
+  <li>Access and refresh tokens are stored encrypted on our servers and used only to act on the
+      account that granted them.</li>
+  <li>Tokens and account data are never sold, shared, or transferred to any third party.</li>
+  <li>We request only the permissions the dashboard actually uses.</li>
+  <li>Disconnecting the account in the dashboard, or revoking access from TikTok settings, ends
+      our access immediately.</li>
+</ul>
+
+<h2>The dashboard</h2>
+<p>The application itself is hosted separately and requires a team sign-in:</p>
+<p><a class="cta" href="https://fprb-social.lovable.app">Open the Flip-Press-Social dashboard</a></p>
+
+<footer>
+  <p><strong>Operator:</strong> MD Online Enterprises LLC, doing business as Flip Press.<br>
+  <strong>Contact:</strong> <a href="mailto:support@flip-press.com">support@flip-press.com</a><br>
+  <strong>TikTok App ID:</strong> 7582597708039063608</p>
+  <p><a href="/privacy/">Privacy Policy</a> &nbsp;·&nbsp; <a href="/terms/">Terms of Service</a>
+  &nbsp;·&nbsp; <a href="https://flip-press.com">flip-press.com</a></p>
+</footer>
+
+</div>
+</body>
+</html>
