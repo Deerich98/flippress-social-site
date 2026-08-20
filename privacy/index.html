@@ -36,8 +36,8 @@
 <div class="wrap">
 
 <h1>FlipPress Privacy Policy</h1>
-<p class="eff"><strong>Effective Date: August 16, 2026</strong></p>
-<p class="covers">This policy covers: flip-press.com (the “Website”), the FlipPress iOS app (the “App”), and the FlipPress Crosslister Chrome Extension (the “Extension”).</p>
+<p class="eff"><strong>Effective Date: August 20, 2026</strong></p>
+<p class="covers">This policy covers: flip-press.com (the “Website”), <strong>social.flip-press.com (“FlipPress Social”)</strong>, the FlipPress iOS app (the “App”), and the FlipPress Crosslister Chrome Extension (the “Extension”).</p>
 
 <nav class="toc" aria-label="Table of contents">
   <ul>
@@ -48,6 +48,7 @@
     <li><a href="#location">Mileage Tracking &amp; Location</a></li>
     <li><a href="#expenses">Expenses &amp; Receipts</a></li>
     <li><a href="#connections">Marketplace Connections</a></li>
+    <li><a href="#social">FlipPress Social &amp; Connected Social Accounts</a></li>
     <li><a href="#extension">Chrome Extension &amp; Browser Automation</a></li>
     <li><a href="#use">How We Use Information</a></li>
     <li><a href="#security">How We Protect Information</a></li>
@@ -157,6 +158,81 @@
 </ul>
 <h3>Limitations</h3>
 <p>Automation depends on the marketplace’s current website. If a marketplace changes their site or rules, the Extension may need updates. We follow marketplace terms and apply rate limits to avoid abusive behavior.</p>
+
+<h2 id="social">FlipPress Social &amp; Connected Social Accounts</h2>
+<p><strong>FlipPress Social</strong> (<a href="https://social.flip-press.com">social.flip-press.com</a>)
+is our social publishing tool. You upload a video or image once, give it a title and caption, and
+publish it to the social accounts you have connected. Everything else in this policy applies to
+FlipPress Social too; this section describes what is specific to it.</p>
+
+<h3>Your FlipPress Social sign-in</h3>
+<p>Signing in uses an email address and a password. Passwords are handled by our authentication
+provider and held only as a one-way hash — we never see or store your password in readable form.</p>
+
+<h3>Connecting a social account</h3>
+<p>Each platform is connected through its own official sign-in (OAuth). You enter your credentials on
+the platform’s own site, never in FlipPress, so <strong>we never see your social account
+password.</strong> The platform hands us an access token instead. For each connected account we
+store:</p>
+<ul>
+  <li>the <strong>access token and refresh token</strong> the platform issued, and when they expire;</li>
+  <li>the <strong>account identifier and display name</strong> the platform returns — for example a
+      TikTok open ID, a Facebook Page ID, an Instagram account ID — so the dashboard can show you
+      which account you are about to post to, and, if you connect a business or advertising account
+      for advertising features, the identifiers for those;</li>
+  <li>the <strong>permissions (scopes) you granted</strong>, so we can tell what we are allowed to do.</li>
+</ul>
+<p>We do not receive or store your social account password, your follower or contact lists, your
+private messages, or the content of posts you did not publish through FlipPress.</p>
+
+<h3>TikTok</h3>
+<p>When you connect TikTok we request only the permissions the feature needs, and we use them for
+nothing else:</p>
+<ul>
+  <li><code>user.info.basic</code> — reads your TikTok open ID, display name and avatar, so the
+      dashboard can show which account a post is going to.</li>
+  <li><code>video.upload</code> — sends a video to your TikTok inbox as a draft, for you to review,
+      edit and post yourself inside TikTok.</li>
+  <li><code>video.publish</code> — posts a video directly to your profile, using the title, privacy
+      setting and interaction settings you chose on the confirmation screen before publishing.</li>
+</ul>
+<p>Nothing is posted without you scheduling or confirming it. We do not read your existing TikTok
+videos, your followers, or your analytics beyond the per-post figures described below.</p>
+
+<h3>YouTube</h3>
+<p>FlipPress Social uses <strong>YouTube API Services</strong> to upload videos and thumbnails to the
+channel you connect. By using this feature you also agree to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google’s handling of
+data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+You can review or revoke FlipPress’s access to your Google account at any time at
+<a href="https://myaccount.google.com/permissions">Google’s security settings page</a>.</p>
+
+<h3>Facebook, Instagram and X</h3>
+<p>Connecting a Facebook Page or an Instagram business account stores the Page or account identifier,
+its name, and the tokens Meta issues, so we can publish the posts and reels you schedule. Connecting
+X stores the tokens for that account so we can publish the posts you schedule. Your use of those
+platforms remains governed by their own terms and privacy policies.</p>
+
+<h3>What we publish, and what we read back</h3>
+<p>We publish only the content you provide — the video or image, the title, the caption, and the
+settings you chose. After a post is published we store the platform’s <strong>post identifier and
+link</strong> so we can show you the result, and we periodically retrieve <strong>aggregate
+performance figures</strong> for those posts, such as views, likes, comments and shares, to report on
+how the content performed. Those are counts about posts we published on your behalf; we do not
+collect information about the individual people who watched or engaged with them.</p>
+
+<h3>Disconnecting, and deleting what we hold</h3>
+<p>You can disconnect any platform from FlipPress Social, which deletes the stored tokens for that
+account and ends our access. You can also revoke FlipPress independently from inside the platform
+itself — for example in your TikTok account settings, or at Google’s security settings page for
+YouTube. Revoking there stops our access immediately, whether or not you disconnect here. To have the
+posts and performance figures we stored deleted as well, contact us at
+<a href="mailto:privacy@flip-press.com">privacy@flip-press.com</a>.</p>
+
+<div class="note"><p><strong>What we never do with a connected account.</strong> We do not sell or rent
+social account data. We do not use it for advertising targeting or to build profiles of you or your
+audience. And we do not post, comment, follow, like, or message anyone on your behalf beyond
+publishing the content you submit.</p></div>
 
 <h2 id="use">How We Use Your Information</h2>
 <p>We use your data to:</p>
